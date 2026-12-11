@@ -1,4 +1,8 @@
 streamlit
 pandas
 plotly
+<<<<<<< HEAD
 openpyxl
+=======
+openpyxl
+>>>>>>> origin/main
